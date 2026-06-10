@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "python",
+      "args": ["C:\\weather-mcp\\server.py"],
+      "env": {}
+    }
+  }
+}
